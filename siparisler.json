@@ -1,0 +1,7002 @@
+[
+  {
+    "siparis_no": "SP-1001",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1002",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1003",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1004",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1005",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1006",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1007",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1008",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1009",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1010",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1011",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1012",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1013",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1014",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1015",
+    "urun": "Akıllı Saat S5",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1016",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1017",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1018",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1019",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1020",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1021",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1022",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1023",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1024",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1025",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1026",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1027",
+    "urun": "Tablet Air 11",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1028",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1029",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1030",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1031",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1032",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1033",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1034",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1035",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1036",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1037",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1038",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1039",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1040",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1041",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1042",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1043",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1044",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1045",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1046",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1047",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1048",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1049",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1050",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1051",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1052",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1053",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1054",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1055",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1056",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1057",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1058",
+    "urun": "Tablet Air 11",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1059",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1060",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1061",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1062",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1063",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1064",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1065",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1066",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1067",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1068",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1069",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1070",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1071",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1072",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1073",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1074",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1075",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1076",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1077",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1078",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1079",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1080",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1081",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1082",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1083",
+    "urun": "Akıllı Saat S5",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1084",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1085",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1086",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1087",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1088",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1089",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1090",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1091",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1092",
+    "urun": "Tablet Air 11",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1093",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1094",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1095",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1096",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1097",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1098",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1099",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1100",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1101",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1102",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1103",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1104",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1105",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1106",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1107",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1108",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1109",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1110",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1111",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1112",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1113",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1114",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1115",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1116",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1117",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1118",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1119",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1120",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1121",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1122",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1123",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1124",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1125",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1126",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1127",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1128",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1129",
+    "urun": "Akıllı Saat S5",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1130",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1131",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1132",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1133",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1134",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1135",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1136",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1137",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1138",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1139",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1140",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1141",
+    "urun": "Tablet Air 11",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1142",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1143",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1144",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1145",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1146",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1147",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1148",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1149",
+    "urun": "Akıllı Saat S5",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1150",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1151",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1152",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1153",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1154",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1155",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1156",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1157",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1158",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1159",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1160",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1161",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1162",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1163",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1164",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1165",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1166",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1167",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1168",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1169",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1170",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1171",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1172",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1173",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1174",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1175",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1176",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1177",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1178",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1179",
+    "urun": "Tablet Air 11",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1180",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1181",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1182",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1183",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1184",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1185",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1186",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1187",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1188",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1189",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1190",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1191",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1192",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1193",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1194",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1195",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1196",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1197",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1198",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1199",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1200",
+    "urun": "Akıllı Saat S5",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1201",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1202",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1203",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1204",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1205",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1206",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1207",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1208",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1209",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1210",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1211",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1212",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1213",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1214",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1215",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1216",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1217",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1218",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1219",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1220",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1221",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1222",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1223",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1224",
+    "urun": "Tablet Air 11",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1225",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1226",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1227",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1228",
+    "urun": "Tablet Air 11",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1229",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1230",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1231",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1232",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1233",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1234",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1235",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1236",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1237",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1238",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1239",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1240",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1241",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1242",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1243",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1244",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1245",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1246",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1247",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1248",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1249",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1250",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1251",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1252",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1253",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1254",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1255",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1256",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1257",
+    "urun": "Tablet Air 11",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1258",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1259",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1260",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1261",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1262",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1263",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1264",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1265",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1266",
+    "urun": "Tablet Air 11",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1267",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1268",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1269",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1270",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1271",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1272",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1273",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1274",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1275",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1276",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1277",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1278",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1279",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1280",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1281",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1282",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1283",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1284",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1285",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1286",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1287",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1288",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1289",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1290",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1291",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1292",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1293",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1294",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1295",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1296",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1297",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1298",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1299",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1300",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1301",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1302",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1303",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1304",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1305",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1306",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1307",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1308",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1309",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1310",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1311",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1312",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1313",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1314",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1315",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1316",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1317",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1318",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1319",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1320",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1321",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1322",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1323",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1324",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1325",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1326",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1327",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1328",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1329",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1330",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1331",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1332",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1333",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1334",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1335",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1336",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1337",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1338",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1339",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1340",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1341",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1342",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1343",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1344",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1345",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1346",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1347",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1348",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1349",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1350",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1351",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1352",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1353",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1354",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1355",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1356",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1357",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1358",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1359",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1360",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1361",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1362",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1363",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1364",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1365",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1366",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1367",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1368",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1369",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1370",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1371",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1372",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1373",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1374",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1375",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1376",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1377",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1378",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1379",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1380",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1381",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1382",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1383",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1384",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1385",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1386",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1387",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1388",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1389",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1390",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1391",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1392",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1393",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1394",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1395",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1396",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1397",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1398",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1399",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1400",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1401",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1402",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1403",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1404",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1405",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1406",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1407",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1408",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1409",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1410",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1411",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1412",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1413",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1414",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1415",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1416",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1417",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1418",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1419",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1420",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1421",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1422",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1423",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1424",
+    "urun": "Akıllı Saat S5",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1425",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1426",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1427",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1428",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1429",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1430",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1431",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1432",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1433",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1434",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1435",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1436",
+    "urun": "Akıllı Saat S5",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1437",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1438",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1439",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1440",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1441",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1442",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1443",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1444",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1445",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1446",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1447",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1448",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1449",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1450",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1451",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1452",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1453",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1454",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1455",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1456",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1457",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1458",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1459",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1460",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1461",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1462",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1463",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1464",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1465",
+    "urun": "Akıllı Saat S5",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1466",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1467",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1468",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1469",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1470",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1471",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1472",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1473",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1474",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1475",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1476",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1477",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1478",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1479",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1480",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1481",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1482",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1483",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1484",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1485",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1486",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1487",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1488",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1489",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1490",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1491",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1492",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1493",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1494",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1495",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1496",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1497",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1498",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1499",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1500",
+    "urun": "Akıllı Saat S5",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1501",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1502",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1503",
+    "urun": "Tablet Air 11",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1504",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1505",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1506",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1507",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1508",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1509",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1510",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1511",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1512",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1513",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1514",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1515",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1516",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1517",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1518",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1519",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1520",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1521",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1522",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1523",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1524",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1525",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1526",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1527",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1528",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1529",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1530",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1531",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1532",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1533",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1534",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1535",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1536",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1537",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1538",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1539",
+    "urun": "Akıllı Saat S5",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1540",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1541",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1542",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1543",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1544",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1545",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1546",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1547",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1548",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1549",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1550",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1551",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1552",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1553",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1554",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1555",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1556",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1557",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1558",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1559",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1560",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1561",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1562",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1563",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1564",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1565",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1566",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1567",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1568",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1569",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1570",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1571",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1572",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1573",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1574",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1575",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1576",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1577",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1578",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1579",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1580",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1581",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1582",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1583",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1584",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1585",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1586",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1587",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1588",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1589",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1590",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1591",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1592",
+    "urun": "Tablet Air 11",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1593",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1594",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1595",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1596",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1597",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1598",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1599",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1600",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1601",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1602",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1603",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1604",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1605",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1606",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1607",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1608",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1609",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1610",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1611",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1612",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1613",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1614",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1615",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1616",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1617",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1618",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1619",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1620",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1621",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1622",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1623",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1624",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1625",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1626",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1627",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1628",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1629",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1630",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1631",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1632",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1633",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1634",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1635",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1636",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1637",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1638",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1639",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1640",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1641",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1642",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1643",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1644",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1645",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1646",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1647",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1648",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1649",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1650",
+    "urun": "Tablet Air 11",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1651",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1652",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1653",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1654",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1655",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1656",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1657",
+    "urun": "Tablet Air 11",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1658",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1659",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1660",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1661",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1662",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-23"
+  },
+  {
+    "siparis_no": "SP-1663",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1664",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1665",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1666",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1667",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1668",
+    "urun": "Akıllı Saat S5",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1669",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1670",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1671",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1672",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1673",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1674",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1675",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1676",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1677",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1678",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1679",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1680",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1681",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1682",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1683",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1684",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1685",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1686",
+    "urun": "Tablet Air 11",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1687",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1688",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1689",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1690",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1691",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1692",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1693",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1694",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1695",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1696",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1697",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1698",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1699",
+    "urun": "Akıllı Saat S5",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1700",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1701",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1702",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1703",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1704",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1705",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1706",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1707",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1708",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1709",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1710",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1711",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1712",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1713",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1714",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1715",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1716",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1717",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1718",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1719",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1720",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1721",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1722",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1723",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1724",
+    "urun": "Akıllı Saat S5",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1725",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1726",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1727",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1728",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1729",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1730",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1731",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1732",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1733",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1734",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1735",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1736",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1737",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1738",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1739",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1740",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1741",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1742",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1743",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1744",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1745",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1746",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1747",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1748",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1749",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1750",
+    "urun": "Akıllı Saat S5",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1751",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1752",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1753",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1754",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1755",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1756",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1757",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1758",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1759",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1760",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1761",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1762",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-24"
+  },
+  {
+    "siparis_no": "SP-1763",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1764",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1765",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1766",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1767",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1768",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1769",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1770",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1771",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1772",
+    "urun": "Akıllı Saat S5",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1773",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1774",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1775",
+    "urun": "Mekanik Klavye K80",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1776",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1777",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1778",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1779",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1780",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1781",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1782",
+    "urun": "Tablet Air 11",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1783",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1784",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1785",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1786",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1787",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1788",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1789",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1790",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1791",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1792",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1793",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1794",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1795",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1796",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1797",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1798",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1799",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1800",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1801",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1802",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1803",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1804",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1805",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1806",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1807",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1808",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-12"
+  },
+  {
+    "siparis_no": "SP-1809",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1810",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1811",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1812",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1813",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1814",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1815",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1816",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1817",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1818",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1819",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1820",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-03"
+  },
+  {
+    "siparis_no": "SP-1821",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1822",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1823",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1824",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1825",
+    "urun": "Tablet Air 11",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1826",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1827",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1828",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1829",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1830",
+    "urun": "Mekanik Klavye K80",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1831",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1832",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1833",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1834",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1835",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1836",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1837",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1838",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1839",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1840",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1841",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1842",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1843",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1844",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1845",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1846",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1847",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1848",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1849",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1850",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1851",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1852",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1853",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1854",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1855",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1856",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1857",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1858",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1859",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1860",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1861",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1862",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1863",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1864",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1865",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1866",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1867",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1868",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1869",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1870",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1871",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1872",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1873",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1874",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1875",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1876",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1877",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1878",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1879",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1880",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1881",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-02"
+  },
+  {
+    "siparis_no": "SP-1882",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1883",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1884",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1885",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-28"
+  },
+  {
+    "siparis_no": "SP-1886",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1887",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1888",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-10"
+  },
+  {
+    "siparis_no": "SP-1889",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1890",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1891",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1892",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1893",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1894",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1895",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1896",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1897",
+    "urun": "Akıllı Saat S5",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1898",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1899",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1900",
+    "urun": "Akıllı Saat S5",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1901",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1902",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1903",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1904",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1905",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1906",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1907",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1908",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1909",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1910",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1911",
+    "urun": "100W Type-C Örgülü Şarj Kablosu",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1912",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1913",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-30"
+  },
+  {
+    "siparis_no": "SP-1914",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1915",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1916",
+    "urun": "32 inç 4K Monitör Pro 32",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1917",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1918",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-21"
+  },
+  {
+    "siparis_no": "SP-1919",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1920",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1921",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1922",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-22"
+  },
+  {
+    "siparis_no": "SP-1923",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1924",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1925",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1926",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1927",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1928",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1929",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1930",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-07"
+  },
+  {
+    "siparis_no": "SP-1931",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1932",
+    "urun": "Harici HDD 2 TB",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1933",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1934",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1935",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1936",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1937",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1938",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1939",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1940",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1941",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1942",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1943",
+    "urun": "NovaPhone 12 Akıllı Telefon",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1944",
+    "urun": "Webcam HD Pro 1080p",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1945",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "İade tamamlandı",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1946",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1947",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1948",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-06"
+  },
+  {
+    "siparis_no": "SP-1949",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1950",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1951",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1952",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-25"
+  },
+  {
+    "siparis_no": "SP-1953",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1954",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1955",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1956",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1957",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1958",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1959",
+    "urun": "USB-C Çoklayıcı Hub 8-in-1",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1960",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1961",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1962",
+    "urun": "Laptop Soğutucu Stand RGB",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1963",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1964",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-11-23"
+  },
+  {
+    "siparis_no": "SP-1965",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-05"
+  },
+  {
+    "siparis_no": "SP-1966",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-17"
+  },
+  {
+    "siparis_no": "SP-1967",
+    "urun": "Bluetooth Hoparlör Boom Mini",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1968",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-29"
+  },
+  {
+    "siparis_no": "SP-1969",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-11"
+  },
+  {
+    "siparis_no": "SP-1970",
+    "urun": "Wi-Fi 6E Mesh Router Sistemi",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1971",
+    "urun": "Kablosuz Oyuncu Faresi M7",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1972",
+    "urun": "Akıllı Saat S5",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-11-26"
+  },
+  {
+    "siparis_no": "SP-1973",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1974",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "Dağıtımda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-13"
+  },
+  {
+    "siparis_no": "SP-1975",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  },
+  {
+    "siparis_no": "SP-1976",
+    "urun": "65W GaN Hızlı Şarj Adaptörü",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1977",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1978",
+    "urun": "Tablet Air 11",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-01"
+  },
+  {
+    "siparis_no": "SP-1979",
+    "urun": "Gürültü Önleyici Kulaklık Z9",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1980",
+    "urun": "Kablosuz Kulaklık X2",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1981",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Anadolu Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-1982",
+    "urun": "UltraBook Pro 14 Laptop",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1983",
+    "urun": "Akıllı Bileklik Fit 4",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-18"
+  },
+  {
+    "siparis_no": "SP-1984",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-14"
+  },
+  {
+    "siparis_no": "SP-1985",
+    "urun": "Stüdyo Kondenser Mikrofon M1",
+    "durum": "Kargoya hazır",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1986",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-15"
+  },
+  {
+    "siparis_no": "SP-1987",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-11-27"
+  },
+  {
+    "siparis_no": "SP-1988",
+    "urun": "27 inç QHD Monitör V27",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Jet Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1989",
+    "urun": "Oyuncu Kulaklığı Pulse 7.1",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1990",
+    "urun": "Harici HDD 2 TB",
+    "durum": "Kargoda (Gecikme bildirildi)",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-20"
+  },
+  {
+    "siparis_no": "SP-1991",
+    "urun": "NovaPhone 12 Pro",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-16"
+  },
+  {
+    "siparis_no": "SP-1992",
+    "urun": "E-Kitap Okuyucu PaperLight 7",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-09"
+  },
+  {
+    "siparis_no": "SP-1993",
+    "urun": "Powerbank 20000 mAh Hızlı Şarj",
+    "durum": "İade talebi oluşturuldu",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1994",
+    "urun": "Akıllı Ev Güvenlik Kamerası 2K",
+    "durum": "Hazırlanıyor",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1995",
+    "urun": "Akıllı Saat S5",
+    "durum": "İade incelemesinde",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1996",
+    "urun": "Kablosuz Şarj Standı Q15",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1997",
+    "urun": "Ergonomik Dikey Fare V3",
+    "durum": "İptal edildi",
+    "kargo_firmasi": null,
+    "tahmini_teslim": null
+  },
+  {
+    "siparis_no": "SP-1998",
+    "urun": "Taşınabilir SSD 1 TB",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-04"
+  },
+  {
+    "siparis_no": "SP-1999",
+    "urun": "Oyun Bilgisayarı Titan 15",
+    "durum": "Kargoda",
+    "kargo_firmasi": "Ekspres Kargo",
+    "tahmini_teslim": "2026-12-19"
+  },
+  {
+    "siparis_no": "SP-2000",
+    "urun": "Mini Projeksiyon Cihazı CineMini",
+    "durum": "Teslim edildi",
+    "kargo_firmasi": "Hızlı Kargo",
+    "tahmini_teslim": "2026-12-08"
+  }
+]
